@@ -9278,6 +9278,20 @@
 		(layer "Edge.Cuts")
 		(uuid "f36446aa-dc27-472e-bb80-456295836c59")
 	)
+	(gr_text "STATUS"
+		(at 144.78 100.965 90)
+		(layer "F.SilkS")
+		(uuid "3de6de34-bfd3-402b-b45c-4a33512ab164")
+		(effects
+			(font
+				(size 1 0.5)
+				(thickness 0.1)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "Medulla Core V1"
 		(at 158.75 64.77 0)
 		(layer "F.SilkS" knockout)
@@ -9290,6 +9304,20 @@
 				(italic yes)
 			)
 			(justify bottom)
+		)
+	)
+	(gr_text "POWER"
+		(at 135.89 77.47 90)
+		(layer "F.SilkS")
+		(uuid "90c03fa2-8ea6-42b8-8596-dfcbb56328ba")
+		(effects
+			(font
+				(size 1 0.5)
+				(thickness 0.1)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
 		)
 	)
 	(segment

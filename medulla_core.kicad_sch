@@ -4,6 +4,12 @@
 	(generator_version "9.0")
 	(uuid "8e9fe6b7-0aa1-43ce-abe0-3832587bfd0f")
 	(paper "A4")
+	(title_block
+		(title "Medulla Core")
+		(date "2025-11-28")
+		(rev "#1")
+		(company "Richie Kho Hui Huan")
+	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"
 			(pin_numbers
